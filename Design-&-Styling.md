@@ -3,7 +3,7 @@
 
 # Look & Feel other websites
 <img width="1275" alt="Scherm­afbeelding" src="https://user-images.githubusercontent.com/96444157/223106578-3cc886d3-e30c-489f-a58c-f29d4d487d66.png">
-*Other websites that are previewing their animals*
+Other websites that are previewing their animals
 
 <img width="1279" alt="Scherm­afbeelding 2023-03-06 om 13 12 52" src="https://user-images.githubusercontent.com/96444157/223107257-4bafcef6-73a7-4191-8874-49ff85069cfb.png">
 Websites that matches animals to people.
