@@ -1,16 +1,16 @@
 ## Concept
-* [Ideas & Concept](https://github.com/lucaoudejans/projecttech/wiki/Idea-&-concept)
-* [Target Audience](https://github.com/lucaoudejans/projecttech/wiki/Target-Audience)
-* [Job Stories](https://github.com/lucaoudejans/projecttech/wiki/Job-stories)
-* [Requirements](https://github.com/lucaoudejans/projecttech/wiki/Requirements)
-* [Design & Styling](https://github.com/lucaoudejans/projecttech/wiki/Design-&-Styling)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
+* [💡 Ideas & Concept](https://github.com/lucaoudejans/projecttech/wiki/Idea-&-concept)
+* [👱🏼‍♀️ Target Audience](https://github.com/lucaoudejans/projecttech/wiki/Target-Audience)
+* [💼 Job Stories](https://github.com/lucaoudejans/projecttech/wiki/Job-stories)
+* [🧐 Requirements](https://github.com/lucaoudejans/projecttech/wiki/Requirements)
+* [🧑🏼‍🎨 Design & Styling](https://github.com/lucaoudejans/projecttech/wiki/Design-&-Styling)
+* [🖥️ Interface](https://github.com/lucaoudejans/projecttech/wiki/Interface)
 
 ## Configuration
-* [Version Control](https://github.com/lucaoudejans/projecttech/wiki/Version-control)
-* [Local Dev Environment](https://github.com/lucaoudejans/projecttech/wiki/Local-dev-environment)
-* [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
+* [💻 Version Control](https://github.com/lucaoudejans/projecttech/wiki/Version-control)
+* [👾 Local Dev Environment](https://github.com/lucaoudejans/projecttech/wiki/Local-dev-environment)
+* [📎 Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
+* [🕹️ Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
