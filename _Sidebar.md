@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/lucaoudejans/projecttech/wiki/Idea-&-concept)
 * [Target Audience](https://github.com/lucaoudejans/projecttech/wiki/Target-Audience)
 * [Job Stories](https://github.com/lucaoudejans/projecttech/wiki/Job-stories)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
+* [Requirements](https://github.com/lucaoudejans/projecttech/wiki/Requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
 * [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
