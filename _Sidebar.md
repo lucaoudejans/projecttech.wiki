@@ -9,7 +9,7 @@
 ## Configuration
 * [💻 Version Control](https://github.com/lucaoudejans/projecttech/wiki/Version-control)
 * [👾 Local Dev Environment](https://github.com/lucaoudejans/projecttech/wiki/Local-dev-environment)
-* [📎 Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
+* [📎 Linters and Standards](https://github.com/lucaoudejans/projecttech/wiki/Linters)
 * [🕹️ Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
 
 ## Server-side
