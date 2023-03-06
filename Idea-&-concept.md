@@ -7,7 +7,7 @@
 * people —> sportclub
 * parents —> babysitters
 * people —> books
-* people -> adoption animals
+* people —> adoption animals
 * filmmakers —> actors 
 
 ### Feature
