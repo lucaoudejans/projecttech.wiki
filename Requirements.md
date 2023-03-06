@@ -1,9 +1,9 @@
 # Requirements list
 
-* The user must be able to log in
-* The user must be able to find information about the animal
-* The user must be able to add animals to their favorites list
-* The user must be able to make an appointment to meet the animal
-* The user must be able to see photo's/video's of the animal
-* The user must be able to search and add filters on the website
-* The user has to get recommendations out of their preferences
+* The user has to be able to log in (M)
+* The user has to be able to find information about the animal (M)
+* The user has to be able to add animals to their favorites list (S)
+* The user has to be able to make an appointment to meet the animal (C)
+* The user has to be able to see photo's/video's of the animal (M)
+* The user has to be able to search and add filters on the website (M)
+* The user has to get recommendations out of their preferences (M)
