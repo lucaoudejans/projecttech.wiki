@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/lucaoudejans/projecttech/wiki/Idea-&-concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
+* [Target Audience](https://github.com/lucaoudejans/projecttech/wiki/Target-Audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
