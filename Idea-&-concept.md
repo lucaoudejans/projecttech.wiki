@@ -1,5 +1,3 @@
-# Idea & Concept
-
 ## Concept
 
 ### Brainstorming
