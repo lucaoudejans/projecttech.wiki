@@ -40,7 +40,7 @@ I'm going to make that with questions you can match the person to an animal that
 :--:
 *After I decided what feature I'm going to be making, I began to draw some raw wireframes*
 
-Sources:
+## Sources:
 * [Bumble picture](https://techcrunch.com/2018/12/18/bumble-now-lets-you-filter-potential-matches-on-bumble-date-bizz-and-bff/)
 * [Tinder picture](https://www.help.tinder.com/hc/nl/articles/115005246123-Likes-You)
 * [Hinge picture](https://techcrunch.com/2018/06/01/dating-app-hinge-is-ditching-the-facebook-login-requirement/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAANGcup-q9G7vs3JUYNnL6dhUbEqvZ9kncYdkjknQnbBTTK-XbQgC0LKaL5kicTjD9FmAsh-pB77YNF1opu3UmqmlXfcox5qpnNCsFII_cbpYLKAL4cB3s2Ut8DLQw-Yo5DfyqImurUclHNI20e4N7uSTCkRhyrZZg_N13M3E0nr0)
