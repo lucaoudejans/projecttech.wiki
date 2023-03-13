@@ -23,6 +23,4 @@
 * [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
