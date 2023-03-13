@@ -11,3 +11,4 @@ For my feature I only use a page for a form and one page for the results. The fo
 ![IMG_6329 normaal](https://user-images.githubusercontent.com/96444157/224662319-99180668-f85a-4491-8c26-80b5fc92f133.jpeg)
 :--:
 *Super lo-fi wireflow*
+Here is a super Lo-fi wireflow on how to navigate to the form. I chose to connect it with the profile page because it's a personal form. The user will get personal recommendations so it's best to keep it by the profile.
