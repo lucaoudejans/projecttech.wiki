@@ -18,7 +18,7 @@
 * [⚙️Database structure](https://github.com/lucaoudejans/projecttech/wiki/Database-structure)
 
 ## Client-side
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
+* [🛹Progressive Enhancement](https://github.com/lucaoudejans/projecttech/wiki/Progressive-enhancement)
 * [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
 * [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
