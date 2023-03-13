@@ -8,6 +8,7 @@ At the moment I'm working in one branch, my **main branch** because I'm working 
 ## Commits
 I commit in my terminal. I try to commit when I make changes because then the version is up to date. 
 How I commit in terminal:
+* git status
 * git add .
 * git commit -a -m "message"
 * git push
