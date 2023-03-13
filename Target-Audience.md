@@ -1,5 +1,5 @@
 # Target audience
-My concept is suitable for people that are looking for adopting an animal. Because the animals will be displayed online, it's easier for people to have a bigger choice of animals. The only requirement for my target audience is, is that they need to want to adopt an animal. Furthermore it's not suitable for a specific kind of group because it's so accommodating for everyone.
+My concept is suitable for people that are looking for adopting an animal. Because the animals will be displayed online, it's easier for people to have a bigger choice of animals. The only requirement for my target audience is, is that they need to want to adopt an animal. Furthermore it's not suitable for a specific kind of group because it's so accommodating for who wants to adopt a pet everyone.
 
 # Wishes & challenges
 I went to talk to a few people that have adopted an animal and to a couple that is looking for an animal at the moment. They came with a few answers: 
