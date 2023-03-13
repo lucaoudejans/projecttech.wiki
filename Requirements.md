@@ -7,3 +7,6 @@
 * The user has to be able to see photo's/video's of the animal (M)
 * The user has to be able to search and add filters on the website (M)
 * The user has to get recommendations out of their preferences (M)
+
+## Sources
+[MoSCoW method](https://www.toolshero.nl/project-management/moscow-methode/)
