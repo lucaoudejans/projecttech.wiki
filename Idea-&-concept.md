@@ -1,4 +1,4 @@
-# Concept
+****# Concept
 
 ## Brainstorming 🧠
 To have an idea for a concept I brainstormed. I wrote all things down that popped up in my head.                              
