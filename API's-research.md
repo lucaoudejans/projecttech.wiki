@@ -5,6 +5,7 @@ An API (Application Programming Interface) is a set of rules and protocols that 
 * [Petfinder API](https://www.petfinder.com/developers/v2/docs/) to have a database with hundreds of pets
 * [Adoptable pet data IPA](https://rescuegroups.org/services/adoptable-pet-data-api/) to have data of adoptable pets
 * [Google maps API](https://developers.google.com/maps) to show the distance to the shelter
+* [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to send my form data to the server without having to reload the page
 
 ## Chosen API
 
@@ -14,3 +15,4 @@ An API (Application Programming Interface) is a set of rules and protocols that 
 * [Web API's](https://www.tutorialsteacher.com/webapi/what-is-web-api)
 * [Petfinder API](https://www.petfinder.com/developers/v2/docs/)
 * [Google maps API](https://developers.google.com/maps)
+* [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
