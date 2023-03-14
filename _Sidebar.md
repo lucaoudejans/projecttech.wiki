@@ -23,4 +23,4 @@
 * [🧍🏼‍♀️Client-side Component](https://github.com/lucaoudejans/projecttech/wiki/Client-side-component)
 
 ## Meta 
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [🦕Resources](https://github.com/lucaoudejans/projecttech/wiki/Resources)
