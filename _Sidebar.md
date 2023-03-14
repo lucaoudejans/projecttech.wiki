@@ -20,7 +20,7 @@
 ## Client-side
 * [🛹Progressive Enhancement](https://github.com/lucaoudejans/projecttech/wiki/Progressive-enhancement)
 * [🔍API's research](https://github.com/lucaoudejans/projecttech/wiki/API's-research)
-* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
+* [🧍🏼‍♀️Client-side Component](https://github.com/lucaoudejans/projecttech/wiki/Client-side-component)
 
 ## Meta 
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
