@@ -9,3 +9,6 @@
 # Chosen job story
 The job story that I'm using is: When looking for a pet to adopt, I want to get recommended matches so that my search will be easier.
 I chose this as job story because it can be overwhelming for people to find the perfect pet. I hope to help them by giving them recommendations based on their preferences. 
+
+# Sources
+* [Job stories](https://www.dewsolutions.in/difference-between-job-stories-user-stories/)
