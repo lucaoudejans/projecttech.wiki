@@ -1,7 +1,16 @@
-Write about what client or third party you researched and why you used specific API's for your feature.
+# API's
+An API (Application Programming Interface) is a set of rules and protocols that allows software applications to communicate with each other. APIs are often used to retrieve data from web servers or to interact with online services such as social media platforms, payment gateways, or messaging systems (RedHat, 2023). There are **web API's** and **third party APi's**. A **third party API** is an API that is provided by a third party company or service, which is usually hosted on their servers (MDN, 2023). A **web API** is an API that is designed to provide access to a web application or web service. Web APIs are typically accessed using HTTP requests (TutorialsTeacher, 2023).
 
-What web API's did you find that could be implemented in your project?
-What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
-Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-How does the web API work?
-If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+## Fitting API's for my feature
+* [Petfinder API](https://www.petfinder.com/developers/v2/docs/) to have a database with hundreds of pets
+* [Adoptable pet data IPA](https://rescuegroups.org/services/adoptable-pet-data-api/) to have data of adoptable pets
+* [Google maps API](https://developers.google.com/maps) to show the distance to the shelter
+
+## Chosen API
+
+# Sources
+* [API research](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces)
+* [Third party API's](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs)
+* [Web API's](https://www.tutorialsteacher.com/webapi/what-is-web-api)
+* [Petfinder API](https://www.petfinder.com/developers/v2/docs/)
+* [Google maps API](https://developers.google.com/maps)
