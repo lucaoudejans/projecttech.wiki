@@ -22,3 +22,7 @@ It's important to write commit messages in correct grammar, make it short and cl
 
 ## Problems, SSH key and personal access token
 I experienced some issues when I first wanted to use terminal to commit to git. My GitHub wasn't connected properly so I wasn't able to use it. After a few days this was resolved with a personal access token. I also made an SSH key 
+
+# Sources
+* [Git branches](https://www.atlassian.com/git/tutorials/using-branches#:~:text=In%20Git%2C%20branches%20are%20a,branch%20to%20encapsulate%20your%20changes.)
+* [Commit message](https://cbea.ms/git-commit/)
