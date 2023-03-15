@@ -11,6 +11,7 @@ beauty-of-opinionated-code-formatters-pfg
 * Cloud Application Platform | Heroku. (z.d.). https://www.heroku.com/ 
 * Definition of Deployment - Gartner Information Technology Glossary. (z.d.). Gartner. https://www.gartner.com/en/information-technology/glossary/deployment 
 * Develop and deploy websites and apps in record time | Netlify. (z.d.). Netlify. https://www.netlify.com/ 
+* Dwyer, S. (2009, 22 april) Progressive Enhancement: What It Is, And How To Use It? https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 * EJS -- Embedded JavaScript templates. (z.d.). https://ejs.co/ 
 * Fetch API - Web APIs | MDN. (2023, 20 februari). https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API 
 * Find and fix problems in your JavaScript code - ESLint - Pluggable JavaScript Linter. (2023, 10 maart). https://eslint.org/ Git Guides - install git. (z.d.). 
