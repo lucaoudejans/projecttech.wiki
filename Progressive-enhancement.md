@@ -4,7 +4,9 @@ You can see progressive enhancement as building a website in layers. You start w
 :--: 
 _This is a good example of progressive enhancement. You can still eat the cake without the icing and extra's (Shopify, 2023)_
 
-## Progressive enhancement for my feature
+For progressive enhancement it's very important that when you start developing, that you begin with a solid foundation. From there you add styling and dynamic features. Progressive enhancement is popular to use because it's easier to maintain, you have less issues with errors and it's user friendly (Dwyer, 2009).
+
+## Progressive enhancement ideas for my feature
 I thought of a few ideas for my feature:
 * preloading images
 * using a form (html) and styling it with css and js
@@ -13,5 +15,13 @@ I thought of a few ideas for my feature:
 
 All ideas are minimalist and simple. I think that's important because I want it to work really good when the `Javascript` is turned off.
 
+## Eventual progressive enhancement 
+For the eventual outcome I thought of a few ways to apply progressive enhancement. Firstly, we will look what happens when `Javascript` is turned off.
+![Window pop up](https://user-images.githubusercontent.com/96444157/225243783-b15d6d60-9bdd-4373-abca-dd5579a7957b.png)
+:--:
+_As you can see I have a window pop up when the user clicks on submit. When the javascript is turned off, it doesn't show up anymore_
+
+
 ## Sources
 * [Picture progressive enhancement](https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care)
+* [Progressive enhancement research](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
