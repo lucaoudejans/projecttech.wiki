@@ -7,10 +7,12 @@ beauty-of-opinionated-code-formatters-pfg
 * Blok Tech. (z.d.). GitHub. https://github.com/cmda-bt 
 * Bumble picture. (z.d.). https://techcrunch.com/2018/12/18/bumble-now-lets-you-filter-potential-matches-on-bumble-date-bizz-and-bff/ 
 * C. (2021a, januari 27). How to Write a Git Commit Message. cbeams. https://cbea.ms/git-commit/ 
+* ChatGPT. (z.d.). https://chat.openai.com/chat
 * Client side component. (z.d.). https://www.cloudflare.com/learning/serverless/glossary/client-side-vs-server-side/#:~:text=In%20web%20development%2C%20'client%20side,performs%20within%20the%20user's%20browser. 
 * Cloud Application Platform | Heroku. (z.d.). https://www.heroku.com/ 
 * Definition of Deployment - Gartner Information Technology Glossary. (z.d.). Gartner. https://www.gartner.com/en/information-technology/glossary/deployment 
 * Develop and deploy websites and apps in record time | Netlify. (z.d.). Netlify. https://www.netlify.com/ 
+* De winkel van ons allemaal | bol.com. (z.d.). Bol.com. https://www.bol.com/nl/nl/
 * Dwyer, S. (2009, 22 april) Progressive Enhancement: What It Is, And How To Use It? https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 * EJS -- Embedded JavaScript templates. (z.d.). https://ejs.co/ 
 * Fetch API - Web APIs | MDN. (2023, 20 februari). https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API 
