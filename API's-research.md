@@ -5,9 +5,12 @@ An API (Application Programming Interface) is a set of rules and protocols that 
 * [Petfinder API](https://www.petfinder.com/developers/v2/docs/) to have a database with hundreds of pets
 * [Adoptable pet data IPA](https://rescuegroups.org/services/adoptable-pet-data-api/) to have data of adoptable pets
 * [Google maps API](https://developers.google.com/maps) to show the distance to the shelter
+* [Window alert](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)
 * [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to send my form data to the server without having to reload the page
 
 ## Chosen API
+Eventually I have chosen for a window alert because it gets the attention of the user and it's feedback for the user. With an event listener I put an alert with the message 'Matched! See your match(es)'. When the user clicks on the submit button they will be directed to the results page.
+
 
 # Sources
 * [API research](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces)
