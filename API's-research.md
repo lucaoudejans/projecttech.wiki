@@ -10,6 +10,9 @@ An API (Application Programming Interface) is a set of rules and protocols that 
 
 ## Chosen API
 Eventually I have chosen for a window alert because it gets the attention of the user and it's feedback for the user. With an event listener I put an alert with the message 'Matched! See your match(es)'. When the user clicks on the submit button they will be directed to the results page.
+![Window pop up](https://user-images.githubusercontent.com/96444157/225243783-b15d6d60-9bdd-4373-abca-dd5579a7957b.png)
+:--:
+_Window pop up_
 
 
 # Sources
@@ -18,4 +21,5 @@ Eventually I have chosen for a window alert because it gets the attention of the
 * [Web API's](https://www.tutorialsteacher.com/webapi/what-is-web-api)
 * [Petfinder API](https://www.petfinder.com/developers/v2/docs/)
 * [Google maps API](https://developers.google.com/maps)
+* [Window alert](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)
 * [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
