@@ -14,6 +14,11 @@ Eventually I have chosen for a window alert because it gets the attention of the
 :--:
 _Window pop up_
 
+Besides the window pop up I also implemented the random cat picture API. Just to make the site look more fun. 
+![Cat image API](https://user-images.githubusercontent.com/96444157/229110841-62885bf0-99c9-43a1-b93a-d8c95961bb99.png)
+:--:
+_Random cat images API_
+
 
 # Sources
 * [API research](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces)
@@ -23,3 +28,4 @@ _Window pop up_
 * [Google maps API](https://developers.google.com/maps)
 * [Window alert](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)
 * [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
+* [Cat Image API](https://thatapicompany.com/a-guide-on-how-to-use-thecatapi/)
