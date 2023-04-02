@@ -37,6 +37,12 @@ For the eventual outcome I thought of a few ways to apply progressive enhancemen
 :--:
 _As you can see I have a window pop up when the user clicks on submit. When the javascript is turned off, it doesn't show up anymore_
 
+As well as the alert, the random cat picture API isn't showing anymore as well.
+![Random cat API](https://user-images.githubusercontent.com/96444157/229347098-b216056b-f743-4754-ba5e-b0b36d2be4b0.png)
+:--:
+_The API is gone so users will only see the form_
+
+
 ![My feature without CSS](https://user-images.githubusercontent.com/96444157/225730082-32d5011a-d136-44c3-be6c-03eb98abf813.png)
 :--:
 _Without CSS my feature still works. It's less pretty but still useable. I made sure to make the logo not too big so it wouldn't take up the whole website_
